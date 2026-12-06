@@ -89,6 +89,8 @@
 
     <!-- Min refresh rate -->
     <string name="min_refresh_rate_title">Minimum refresh rate</string>
+    <string name="refresh_rate_override_power_save_title">Keep refresh rate in battery saver</string>
+    <string name="refresh_rate_override_power_save_summary">Battery saver won\'t lower the refresh rate you picked</string>
 
     <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
     <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Locate the fingerprint sensor on the front of your tablet.</string>
