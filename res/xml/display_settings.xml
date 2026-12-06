@@ -247,6 +247,12 @@
             settings:controller="com.android.settings.display.PeakRefreshRatePreferenceController"/>
 
         <SwitchPreferenceCompat
+            android:key="refresh_rate_override_power_save"
+            android:title="@string/refresh_rate_override_power_save_title"
+            android:summary="@string/refresh_rate_override_power_save_summary"
+            settings:controller="com.android.settings.display.RefreshRateOverridePowerSaveController"/>
+
+        <SwitchPreferenceCompat
             android:key="show_operator_name"
             android:title="@string/show_operator_name_title"
             android:summary="@string/show_operator_name_summary"/>
